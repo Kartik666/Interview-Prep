@@ -1,0 +1,7 @@
+1. [[Introduction]]
+2. [[What happens when you type a URL ?]]
+3. [[Client-Server Architecture]]
+4. [[Network Protocols]]
+5. [[Storage]]
+6. [[Latency and Throughput]]
+7. [[Availability]]

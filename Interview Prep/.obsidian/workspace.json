@@ -1,0 +1,224 @@
+{
+  "main": {
+    "id": "c262a9858ad40e16",
+    "type": "split",
+    "children": [
+      {
+        "id": "c82dac58ce1c8278",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "183d6b78929b9442",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "TECH/JavaScript/*Contents.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "*Contents"
+            }
+          },
+          {
+            "id": "5e66076f34dfaa10",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "TECH/Data Structures & Algorithms/Data Structures/Linked Lists.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Linked Lists"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "3b572dc0073f5ef0",
+    "type": "split",
+    "children": [
+      {
+        "id": "5e63e53194867029",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "87da6fc0666dfbb7",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "fbaa5284be876933",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "b99616a116551317",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "c3af4fbafa6f99fb",
+    "type": "split",
+    "children": [
+      {
+        "id": "89f260003bbdd128",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "37728c709f88754a",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "JavaScript/***Interview Topics***.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for ***Interview Topics***"
+            }
+          },
+          {
+            "id": "8e0580ef8c934d9a",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "JavaScript/***Interview Topics***.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from ***Interview Topics***"
+            }
+          },
+          {
+            "id": "bf8bf81db6745d7a",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "d637d5ab28b4ea61",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "JavaScript/***Interview Topics***.md"
+              },
+              "icon": "lucide-list",
+              "title": "Outline of ***Interview Topics***"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "obsidian-git:Open Git source control": false
+    }
+  },
+  "active": "5e66076f34dfaa10",
+  "lastOpenFiles": [
+    "TECH/JavaScript/*Contents.md",
+    "Singleton Pattern.md",
+    "TECH/JavaScript/Module Pattern.md",
+    "TECH/JavaScript/IndexedDB.md",
+    "TECH/JavaScript/SessionStorage.md",
+    "TECH/JavaScript/LocalStorage.md",
+    "TECH/JavaScript/Currying.md",
+    "TECH/JavaScript/Composition.md",
+    "TECH/JavaScript/Functional Programming.md",
+    "TECH/JavaScript/Higher Order Functions.md",
+    "TECH/JavaScript/Pure functions.md",
+    "TECH/JavaScript/Partial function.md",
+    "TECH/JavaScript/*Resources.md",
+    "Recursion.md",
+    "TECH/JavaScript/Immutability.md",
+    "TECH/JavaScript/Recursion.md",
+    "TECH/JavaScript/First class functions.md",
+    "TECH/JavaScript/Functional Programming",
+    "TECH/Data Structures & Algorithms/Data Structures/Linked Lists.md",
+    "Pasted image 20250126194220.png",
+    "LL+vs+Array+-+BigO.pdf",
+    "Pasted image 20250126194249.png",
+    "TECH/Data Structures & Algorithms/Data Structures/*Contents.md",
+    "TECH/Data Structures & Algorithms/Big O.md",
+    "TECH/JavaScript/Closures.md",
+    "TECH/JavaScript/Scopes.md",
+    "TECH/JavaScript/Generators.md",
+    "TECH/JavaScript/Build own Promise Objects.md",
+    "TECH/JavaScript/Async Patterns.md",
+    "TECH/JavaScript/Async & Await.md",
+    "TECH/JavaScript/Async",
+    "TECH/Data Structures & Algorithms/Algorithms/Tree Traversals",
+    "TECH/Data Structures & Algorithms/Algorithms/Sorting",
+    "TECH/Data Structures & Algorithms/Big O",
+    "TECH/Data Structures & Algorithms/Algorithms",
+    "TECH/Data Structures & Algorithms/Data Structures",
+    "TECH/System Design Template.png",
+    "LYRICS",
+    "TECH"
+  ]
+}
