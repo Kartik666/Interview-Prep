@@ -1,0 +1,33 @@
+---
+color: ""
+---
+
+- **HTTP Basics (review but in depth)**
+    - Difference between **HTTP/1.1, HTTP/2, HTTP/3**
+    - **Request/Response lifecycle**
+    - Idempotent vs non-idempotent methods (`GET` vs `POST`)
+    - Safe vs unsafe methods
+    - Status codes (`2xx`, `3xx`, `4xx`, `5xx`) and their nuances
+- **Request Methods**
+    - When to use `GET` vs `POST` vs `PUT` vs `PATCH` vs `DELETE`
+    - How caching differs across methods
+- **HTTP Headers**
+    - `Content-Type`, `Accept`, `Authorization`
+    - `Cache-Control`, `ETag`, `If-None-Match`, `Last-Modified`
+    - `CORS` headers (`Access-Control-Allow-Origin`, preflight requests)
+    - `Set-Cookie` and `SameSite`, `HttpOnly`, `Secure`
+- **Caching & Performance**
+    - Browser cache vs CDN cache
+    - Client-side caching (stale-while-revalidate, revalidation)
+    - ETag and conditional requests
+- **Security Concerns**
+    - CORS
+    - CSRF vs XSS in API calls
+    - HTTPS/TLS basics
+    - Rate limiting & throttling
+- **Advanced Patterns**
+    - Long polling vs **WebSockets** vs **Server-Sent Events**
+    - gRPC / GraphQL vs REST
+    - Retry strategies & exponential backoff
+    - Request deduplication
+    - Canceling in-flight requests

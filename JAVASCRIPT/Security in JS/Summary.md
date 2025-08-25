@@ -1,0 +1,4 @@
+- **XSS** → sanitize inputs, escape output, use CSP.
+- **CSRF** → SameSite cookies, CSRF tokens, custom headers.
+- **CORS** → configure server `Access-Control-Allow-*` headers properly.
+- **CSP** → lock down sources, use nonces/hashes, disallow inline scripts.
